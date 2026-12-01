@@ -41,9 +41,11 @@ Kyoto Station, the workshop hotel and KRP are connected by the **JR Sagano / San
 
 Kyoto, Japan
 
-KRP has several buildings. Meeting-room details will be provided by the organizers closer to the workshop.
+The workshop takes place in **Building 4, 2F** (one level above ground). **Room 1** opens at **09:00 on 8 December** for on-site check-in. **Room 2** opens at **08:50 on 9–11 December**.
 
-[Official access information](https://www.krp.co.jp/english/access_to_krp/) · [Google map](https://www.google.com/maps/search/?api=1&query=Kyoto+Research+Park)
+Free Wi-Fi is available in both rooms. The network name (SSID) and password are posted inside each room.
+
+[KRP site and floor maps](https://www.krp.co.jp/english/spatial_services/convention/map/) · [Building 4 on Google Maps](https://www.google.com/maps/search/?api=1&query=Kyoto+Research+Park+Building+4%2C+93+Chudoji+Awata-cho%2C+Kyoto)
 </section>
 
 <section class="info-card" markdown>
@@ -51,7 +53,7 @@ KRP has several buildings. Meeting-room details will be provided by the organize
 
 **Train + walk:** take a local JR Sagano Line train to Tambaguchi, the second stop. The train ride is about 4 minutes, followed by about a 4-minute walk to KRP.
 
-**Taxi:** about 10 minutes from Kyoto Station, depending on traffic. Show the driver your meeting-building details when available.
+**Taxi:** about 10 minutes from Kyoto Station, depending on traffic. Ask for Kyoto Research Park, Building 4 (京都リサーチパーク4号館) in the West Area.
 </section>
 </div>
 
@@ -71,9 +73,7 @@ About a 1-minute walk from Umekoji-Kyotonishi Station, one stop from Kyoto Stati
 <section class="info-card" markdown>
 ### Accommodation arrangements
 
-Please follow the organizers' instructions before making workshop-related hotel bookings. Individual dates and accommodation arrangements will be confirmed separately.
-
-For questions about your arrangements, [contact the organizers](#contact).
+If the organizers arranged your stay, please check the dates in your individual booking information. For changes or questions, [contact the organizers](#contact).
 </section>
 </div>
 

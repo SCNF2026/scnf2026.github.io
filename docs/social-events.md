@@ -20,7 +20,7 @@ hide:
 
 ## An afternoon and evening in Kyoto { #kyoto-afternoon .no-permalink }
 
-A garden visit, time to explore, and a Japanese kaiseki dinner in Kyoto.
+For the garden visit, **meet in the lobby of Heian Jingu Kaikan by 14:45**. Be ready to leave at 14:50.
 
 <span id="thursday-10-december"></span>
 
@@ -30,24 +30,24 @@ A garden visit, time to explore, and a Japanese kaiseki dinner in Kyoto.
       <span class="scnf-route__number" aria-hidden="true">01</span>
       <span class="scnf-route__time">15:00–16:00</span>
       <strong id="cultural-visit">Heian Jingu &amp; Shobikan</strong>
-      <span>Shin-en Garden and a special visit to Shobikan, normally closed to the public.</span>
+      <span>Explore the Shin-en Garden with a guide and visit Shobikan, normally closed to the public. Dress warmly.</span>
     </li>
     <li>
       <span class="scnf-route__number" aria-hidden="true">02</span>
-      <span class="scnf-route__time">16:00–17:45 · proposed</span>
+      <span class="scnf-route__time">16:00–17:45</span>
       <strong>Kyoto at your own pace</strong>
-      <span>Short walks, cafés or an indoor break.</span>
+      <span>Take a short walk or stop at a café. Please be back at the Kaikan by 17:45.</span>
     </li>
     <li>
       <span class="scnf-route__number" aria-hidden="true">03</span>
       <span class="scnf-route__time">18:00–20:00</span>
       <strong id="official-dinner">Dinner together</strong>
-      <span>A Japanese kaiseki dinner at Heian Jingu Kaikan.</span>
+      <span>Geihinden, the dining room at the Kaikan, opens at 17:30. A Japanese kaiseki dinner starts at 18:00.</span>
     </li>
   </ol>
 </div>
-<p class="scnf-visit-note">Times are in JST. Meeting and regrouping details will follow. Dress warmly for the garden.</p>
-<p class="scnf-visit-note">An indoor break is available in the shared lounge before 17:00. From 17:00, the dinner room can be used before the meal; drinks are not served during that waiting period.</p>
+<p class="scnf-visit-note">If you are joining us only for dinner, please aim to arrive at the Kaikan at 17:30. We will send you directions separately. All times are in JST.</p>
+<p class="scnf-visit-note">The shared lounge is available until 17:00.</p>
 
 <div class="info-grid scnf-day-photos" markdown>
 <figure class="kyoto-photo">
@@ -78,13 +78,13 @@ Select a number for **place information in Google Maps**. **0** is Heian Jingu K
 <p class="scnf-visit-note">Numbers group nearby places; colours show the type of stop.</p>
 
 <div class="scnf-guide-map scnf-guide-map--desktop">
-  <object data="../assets/okazaki-neighbourhood.svg?v=20261107-map-layout" type="image/svg+xml" width="1160" height="1010" aria-label="Numbered map of seventeen places around Kyoto, with cafés, beer and sake and two highlighted walking streets">
-    <img src="../assets/okazaki-neighbourhood.svg?v=20261107-map-layout" alt="Seventeen numbered places around Okazaki and Higashiyama, with a teal canal walk and a coral arcade-to-Shirakawa walking segment.">
+  <object data="../assets/okazaki-neighbourhood.svg?v=20261202-meeting-point" type="image/svg+xml" width="1160" height="1010" aria-label="Numbered map of seventeen places around Kyoto, with cafés, beer and sake and two highlighted walking streets">
+    <img src="../assets/okazaki-neighbourhood.svg?v=20261202-meeting-point" alt="Seventeen numbered places around Okazaki and Higashiyama, with a teal canal walk and a coral arcade-to-Shirakawa walking segment.">
   </object>
 </div>
 <div class="scnf-guide-map scnf-guide-map--mobile">
-  <object data="../assets/okazaki-neighbourhood-mobile.svg?v=20261107-map-layout" type="image/svg+xml" width="660" height="680" aria-label="Phone map with seventeen numbered stops and two walking segments; zero is the dinner venue">
-    <img src="../assets/okazaki-neighbourhood-mobile.svg?v=20261107-map-layout" alt="Phone map of seventeen numbered Kyoto stops. Zero is the dinner venue; names and details appear below.">
+  <object data="../assets/okazaki-neighbourhood-mobile.svg?v=20261202-meeting-point" type="image/svg+xml" width="660" height="680" aria-label="Phone map with seventeen numbered stops and two walking segments; zero is the dinner venue">
+    <img src="../assets/okazaki-neighbourhood-mobile.svg?v=20261202-meeting-point" alt="Phone map of seventeen numbered Kyoto stops. Zero is the dinner venue; names and details appear below.">
   </object>
 </div>
 
@@ -124,7 +124,7 @@ Select a number for **place information in Google Maps**. **0** is Heian Jingu K
 </nav>
 
 <nav class="scnf-actions scnf-social-actions" aria-label="Neighbourhood map options" markdown>
-[Open full-size map](assets/okazaki-neighbourhood.svg?v=20261107-map-layout){ .md-button target="_blank" rel="noopener" }
+[Open full-size map](assets/okazaki-neighbourhood.svg?v=20261202-meeting-point){ .md-button target="_blank" rel="noopener" }
 [Walk back to the dinner venue](https://www.google.com/maps/dir/?api=1&destination=35.0152411%2C135.7841311&travelmode=walking){ .md-button .md-button--primary }
 </nav>
 <p class="scnf-visit-note">A: canal & books · B: arcade & Shirakawa. Simplified map; distances are approximate. <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> / <a href="https://routing.openstreetmap.de/about.html">FOSSGIS</a> · <a href="../assets/scnf-kyoto-afternoon-places.kml">KML download</a>.</p>
@@ -177,7 +177,7 @@ The former boat railway's lower end, then coffee near Nanzen-ji. Go before sunse
 [Incline & coffee loop · Google Maps](https://www.google.com/maps/dir/?api=1&origin=35.0152411%2C135.7841311&destination=35.0152411%2C135.7841311&travelmode=walking&waypoints=35.0114669%2C135.7881774%7C35.0113644%2C135.7894737)
 </article>
 </div>
-<p class="scnf-visit-note">Times include the return walk and a short stop. <a href="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2712.html">Sunset is around 16:45</a>; allow time to get back before the regrouping time, once announced. Independent outings; refreshments are paid for individually.</p>
+<p class="scnf-visit-note">Times include the return walk and a short stop. <a href="https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2712.html">Sunset is around 16:45</a>. Please return to the Kaikan by 17:45. Refreshments are at your own expense.</p>
 
 ### Places by area { #place-directory .no-permalink }
 
@@ -360,7 +360,7 @@ The former boat railway's lower end, then coffee near Nanzen-ji. Go before sunse
 <h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Nejiri+Manpo+Kyoto" target="_blank" rel="noopener">Nejiri Manpo</a></h4>
 <p class="scnf-place-teaser">Spiral brickwork beneath the former boat railway.</p>
 </div></div>
-<p class="scnf-place-meta"><span>Near Keage Incline (10)</span> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Heian+Jingu+Kaikan+Kyoto&amp;destination=Nejiri+Manpo+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener" aria-label="Walking route to Nejiri Manpo from the dinner venue">Walk</a> · <a href="https://biwakososui.city.kyoto.lg.jp/place/detail/24" target="_blank" rel="noopener">Official site</a></p>
+<p class="scnf-place-meta"><span>Near Keage Incline (10)</span> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Heian+Jingu+Kaikan+Kyoto&amp;destination=Nejiri+Manpo+Kyoto&amp;travelmode=walking" target="_blank" rel="noopener" aria-label="Walking route to Nejiri Manpo from the dinner venue">Walk</a> · <a href="https://biwakososui.kyoto.travel/en/midokoro/53" target="_blank" rel="noopener">Official site</a></p>
 <p class="scnf-place-hours"><small>Daylight stop; save the full aqueduct circuit for an earlier outing.</small></p>
 </li>
 <li class="scnf-place-entry">
@@ -387,7 +387,7 @@ Independent outings after dinner, with your own return arrangements.
 ### On the day { #practical-info .no-permalink }
 
 <details class="scnf-travel-detail scnf-compact-detail" id="getting-back" open markdown>
-<summary>Getting back after dinner</summary>
+<summary>Getting back on your own after dinner</summary>
 
 If you are staying at **The Royal Park Hotel Kyoto Umekoji**, the options below may help. If you explore elsewhere after dinner, check a route from your new location and the last trains before setting out.
 
@@ -406,8 +406,6 @@ If you are staying at **The Royal Park Hotel Kyoto Umekoji**, the options below 
 <strong>The Royal Park Hotel Kyoto Umekoji</strong><br>
 <span lang="ja">ザ ロイヤルパークホテル 京都梅小路<br>京都市下京区観喜寺町9-3</span>
 </address>
-
-These are independent return options.
 </details>
 
 <details class="scnf-travel-detail scnf-compact-detail" id="visit-tips" markdown>
@@ -430,15 +428,13 @@ Regular Thursday hours checked on 6 November 2026. Check current notices for one
 <details class="scnf-travel-detail scnf-compact-detail" id="maps" markdown>
 <summary>Venue maps & access</summary>
 
-Open the venue maps below in Google Maps. Event meeting points will be announced separately.
-
 <span id="heian-map"></span>
 
-Heian Jingu Kaikan, Okazaki, Kyoto (dinner venue).
+Use the Kaikan map for both the 14:45 garden visit meeting point (lobby) and the 18:00 dinner (Geihinden).
 
 <nav class="scnf-actions scnf-social-actions" aria-label="Shrine and dinner venue maps" markdown>
 [Shrine: Google map](https://www.google.com/maps/search/?api=1&query=Heian+Jingu+Shrine+Kyoto){ .md-button }
-[Dinner venue: Google map](https://www.google.com/maps/search/?api=1&query=Heian+Jingu+Kaikan+Kyoto){ .md-button }
+[Heian Jingu Kaikan · Google Maps](https://www.google.com/maps/search/?api=1&query=Heian+Jingu+Kaikan+Kyoto){ .md-button }
 [Venue access](https://www.heianjingu.com/en/#access){ .md-button }
 </nav>
 
@@ -446,11 +442,11 @@ Heian Jingu Kaikan, Okazaki, Kyoto (dinner venue).
 
 ## Taking part { #taking-part .no-permalink }
 
-Participation in social events is optional and needs to be arranged separately from attendance at the academic sessions. Please [contact the organizers](venue.md#contact) about availability and participation.
+Participation in social events is optional and needs to be arranged separately from attendance at the academic sessions. For questions about your arrangements, please [contact the organizers](venue.md#contact).
 
 For places to explore on your own, see [Explore Kyoto](explore-kyoto.md).
 
-<p class="scnf-visit-note" id="welcome-reception"><span id="tuesday-8-december"></span><span id="patio-map"></span>For the 8 December Welcome Reception, see the <a href="../program/#welcome-reception">Program</a>.</p>
+<p class="scnf-visit-note" id="welcome-reception"><span id="tuesday-8-december"></span><span id="patio-map"></span>Registration for the 8 December Welcome Reception closed on 25 November. See the <a href="../program/#welcome-reception">reception time and venue</a>.</p>
 
 <nav class="scnf-actions scnf-social-actions" aria-label="Related workshop information" markdown>
 [Program](program.md){ .md-button }

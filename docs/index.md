@@ -35,11 +35,13 @@ SCNF 2026 is a four-day workshop featuring talks and focused discussions on none
 <dl class="scnf-workshop-format">
   <div>
     <dt>8 December <span>(Open Day)</span></dt>
-    <dd>Talks presenting the main ideas and motivations behind different theories of nonequilibrium flows to a broad audience of researchers and students.</dd>
+    <dd>Talks presenting the main ideas and motivations behind different theories of nonequilibrium flows to a broad audience of researchers and students.<br>
+      <a class="scnf-registration-link" href="program/#open-day">Open Day timetable</a> · Registration closed on 25 November.</dd>
   </div>
   <div>
     <dt>9–11 December</dt>
-    <dd>In-depth research talks by invited speakers, with focused discussions among workshop participants. Participation is by invitation.</dd>
+    <dd>In-depth research talks by invited speakers, with focused discussions among workshop participants. Participation is by invitation.<br>
+      <a class="scnf-registration-link" href="program/#core-day-9-dec">9–11 December timetable</a></dd>
   </div>
 </dl>
 
@@ -48,8 +50,6 @@ SCNF 2026 is a four-day workshop featuring talks and focused discussions on none
 [Program](program.md){ .md-button }
 [Social events](social-events.md){ .md-button }
 </nav>
-
-<p class="hero-participation">For participation enquiries, <a href="venue/#contact">contact the organizers</a>.</p>
 
 </div>
 

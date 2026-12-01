@@ -134,7 +134,7 @@ Explore the riverside around Togetsu-kyo Bridge and the bamboo grove, with templ
 <details class="scnf-travel-detail scnf-compact-detail" id="seasonal-visits" markdown>
 <summary>More ideas · gardens, evening lights & kabuki</summary>
 
-- **[Murin-an](https://murin-an.jp/info/):** a garden fed by the Lake Biwa Canal. Book an hourly entry slot through the official website; reservations open 30 days ahead. [**Closed 9 December**](https://murin-an.jp/press_cat/web/) for maintenance.
+- **[Murin-an](https://murin-an.jp/info/):** a garden fed by the Lake Biwa Canal. Book an hourly entry slot through the official website; reservations open 30 days ahead. [**Closed 9 December**](https://murin-an.jp/news/info20260526/) for maintenance.
 - **[Kodaiji](https://www.kodaiji.com/saiji):** autumn night visits continue through **13 December 2026**, with last entry at **21:30** and closing at **22:00**. An independent evening option; arrange your own travel.
 - **[Minamiza · December Kaomise](https://www.kabuki-bito.jp/theaters/kyoto/):** Kyoto's seasonal kabuki performances run **1–24 December 2026** (no performances on 9 or 17 December). Plan a separate outing and check performance times and tickets.
 

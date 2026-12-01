@@ -460,11 +460,9 @@ body {
   line-height: 1.65;
 }
 
-.md-typeset .hero-participation {
-  margin: 0.7rem 0 0;
-  color: var(--scnf-muted);
-  font-size: 0.72rem;
-  line-height: 1.55;
+.scnf-registration-link {
+  display: inline-block;
+  margin-top: 0.3rem;
 }
 
 .scnf-theme-grid {
@@ -569,6 +567,37 @@ body {
 
 .scnf-program-section > :last-child {
   margin-bottom: 0;
+}
+
+@media screen and (min-width: 601px) {
+  .md-typeset .scnf-program-section table:not([class]) td:first-child {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset .scnf-program-section table:not([class]) {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  .md-typeset .scnf-program-section table:not([class]) :is(th, td) {
+    padding-inline: 0.45rem;
+    overflow-wrap: break-word;
+  }
+
+  .md-typeset .scnf-program-section table:not([class]) :is(th, td):first-child {
+    width: 5rem;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media screen and (max-width: 359px) {
+  .md-typeset .scnf-program-section table:not([class]) :is(th, td):first-child {
+    width: 3.3rem;
+  }
 }
 
 .md-typeset h2 {

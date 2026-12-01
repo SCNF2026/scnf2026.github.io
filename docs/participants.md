@@ -38,9 +38,9 @@ hide:
       <h2 id="zhenning-cai" class="person-card__name">Zhenning Cai</h2>
       <p class="person-card__meta"><span class="person-card__affiliation">National University of Singapore</span> <small class="person-card__country">Singapore</small></p>
     </li>
-    <li class="person-card">
+    <li class="person-card person-card--multi-affiliation">
       <h2 id="michael-dumbser" class="person-card__name">Michael Dumbser</h2>
-      <p class="person-card__meta"><span class="person-card__affiliation">University of Trento</span> <small class="person-card__country">Italy</small></p>
+      <p class="person-card__meta"><span class="person-card__affiliation">University of Trento; Southern University of Science and Technology</span> <small class="person-card__country">Italy · China</small></p>
     </li>
     <li class="person-card">
       <h2 id="marco-ellero" class="person-card__name">Marco Ellero</h2>

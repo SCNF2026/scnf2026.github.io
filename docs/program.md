@@ -12,6 +12,8 @@ We were deeply saddened to learn that Professor Miroslav Grmela, one of the foun
 
 For speakers from across all four days, see [Invited Speakers](participants.md). Participation on 9–11 December is by invitation.
 
+**For speakers:** For the Open Day on 8 December, please send your slides (PDF or PowerPoint) to Takashi Arima by Sunday 6 December. Slides will be shown from the workshop computer. On 9–11 December, please use your own laptop. An HDMI cable will be available. Please bring an adapter if your laptop needs one.
+
 <nav class="scnf-jump-links" aria-label="Program sections" markdown>
 [8th Dec. (Open Day)](#open-day)
 [9th Dec.](#core-day-9-dec)
@@ -20,7 +22,7 @@ For speakers from across all four days, see [Invited Speakers](participants.md).
 </nav>
 
 <div class="scnf-notice" markdown>
-**Tentative program.** Talk times are approximate. All times are in Japan Standard Time (JST, UTC+9).
+**Updated 2 December 2026.** All times are in Japan Standard Time (JST, UTC+9).
 </div>
 
 <section class="scnf-program-section" aria-labelledby="open-day" markdown>
@@ -28,11 +30,7 @@ For speakers from across all four days, see [Invited Speakers](participants.md).
 
 Talks presenting the main ideas and motivations behind different theories of nonequilibrium flows to a broad audience of researchers and students.
 
-Open to the public, with live online viewing planned. Please register by **Wednesday, 25 November 2026**. In-person places are limited and allocated on a first-come, first-served basis. Online viewing details will be sent by email.
-
-<div class="scnf-actions" markdown>
-[Register for the Open Day](https://docs.google.com/forms/d/e/1FAIpQLSe2pTipkq_zGs1-aRj9BL6ajEe1r8SW2XDOANNxrEkDaPLuoA/viewform?usp=publish-editor){ .md-button .md-button--primary }
-</div>
+**Public registration for the Open Day and the Welcome Reception closed on 25 November.** The talks are free. Registered online attendees will receive the viewing link by email. Questions are taken in the room only.
 
 ### Open Day timetable { #open-day-timetable .no-permalink }
 
@@ -43,20 +41,20 @@ Open to the public, with live online viewing planned. Please register by **Wedne
 | 09:00–09:20 | Doors open and on-site check-in |
 | 09:20–09:25 | Announcements |
 | 09:25–09:30 | Opening · Takashi Arima |
-| 09:30–10:15 | **Tommaso Ruggeri**<br>Rational Extended Thermodynamics: From Kinetic Theory to Complex Materials |
+| 09:30–10:15 | **Tommaso Ruggeri** · Session chair: Takashi Arima<br>Rational Extended Thermodynamics: From Kinetic Theory to Complex Materials |
 | 10:15–10:40 | Coffee and informal discussion |
-| 10:40–11:25 | **Masaru Sugiyama**<br>Rational Extended Thermodynamics: Past, Present, and Future—A Physicist’s Perspective |
+| 10:40–11:25 | **Masaru Sugiyama** · Session chair: Takashi Arima<br>Rational Extended Thermodynamics: Past, Present, and Future—A Physicist’s Perspective |
 | 11:25–11:50 | Coffee and informal discussion |
-| 11:50–12:35 | **Kazuo Aoki**<br>A two-temperature fluid system for a polyatomic gas based on kinetic theory |
+| 11:50–12:35 | **Kazuo Aoki** · Session chair: Elvira Barbera<br>A two-temperature fluid system for a polyatomic gas based on kinetic theory |
 | 12:35–13:50 | Lunch break |
-| 13:50–14:35 | **Alejandro L Garcia**<br>Hydrodynamic Fluctuations – Theory, Algorithms, and Applications |
+| 13:50–14:35 | **Alejandro L. Garcia** · Session chair: Elvira Barbera<br>Hydrodynamic Fluctuations – Theory, Algorithms, and Applications |
 | 14:35–15:00 | Coffee and informal discussion |
-| 15:00–15:45 | **Michal Pavelka**<br>GENERIC: Where there is matter, there is geometry |
+| 15:00–15:45 | **Michal Pavelka** · Session chair: Francesca Brini<br>GENERIC: Where there is matter, there is geometry |
 | 15:45–16:10 | Coffee and informal discussion |
-| 16:10–16:55 | **Henning Struchtrup**<br>Generalized Thermodynamically Admissible Transport Equations for Rarefied Gas Flows |
+| 16:10–16:55 | **Henning Struchtrup** · Session chair: Francesca Brini<br>Generalized Thermodynamically Admissible Transport Equations for Rarefied Gas Flows |
 | 16:55–17:00 | Closing remarks and announcements · Takashi Arima |
 | 17:00–17:20 | Optional coffee and informal discussion |
-| 17:45–19:45 | <strong id="welcome-reception">Welcome Reception</strong><br>Optional standing buffet at [Restaurant PATIO, KRP](https://www.krp.co.jp/english/spatial_services/convention/facilities/patio.html), Building 1, 1F. A separate fee applies. |
+| 17:45–19:45 | <strong id="welcome-reception">Welcome Reception</strong><br>Standing buffet for registered guests at [Restaurant PATIO, KRP](https://www.krp.co.jp/english/spatial_services/convention/facilities/patio.html), Building 1, 1F. A separate fee applies. |
 
 </section>
 
@@ -67,20 +65,21 @@ Open to the public, with live online viewing planned. Please register by **Wedne
 
 | Time (JST) | Session |
 | --- | --- |
-| 09:00–09:20 | Room opens and arrival |
-| 09:20–10:00 | **Shigeru Takata**<br>Some results on the kinetic theory for dense gases |
+| 08:50–09:20 | Room opens and arrival |
+| 09:20–10:00 | **Shigeru Takata** · Session chair: Henning Struchtrup<br>Some results on the kinetic theory for dense gases |
 | 10:00–10:40 | **Tetsuro Tsuji**<br>Thermal-slip boundary condition in the presence of a near-wall interaction potential |
 | 10:40–11:10 | Coffee and informal discussion |
-| 11:10–11:50 | **Michael Dumbser**<br>Compatible Numerical Schemes for Thermodynamically Compatible Systems of Hyperbolic Partial Differential Equations |
+| 11:10–11:50 | **Michael Dumbser** · Session chair: Tommaso Ruggeri<br>Compatible Numerical Schemes for Thermodynamically Compatible Systems of Hyperbolic Partial Differential Equations |
 | 11:50–12:30 | **Zhenning Cai**<br>Modelling and Simulation of Rarefied Gases — A Study of Boltzmann Collision Operators |
-| 12:30–13:45 | Lunch break |
-| 13:45–14:25 | **Marco Ellero**<br>From Structure-Preserving Discretization to Data-Driven Model Discovery within GENERIC |
+| 12:30–12:40 | Group photo (planned) |
+| 12:40–13:45 | Lunch break |
+| 13:45–14:25 | **Marco Ellero** · Session chair: Masaru Sugiyama<br>From Structure-Preserving Discretization to Data-Driven Model Discovery within GENERIC |
 | 14:25–15:05 | **Ilya Peshkov**<br>On geometrization of non-equilibrium thermodynamics: heat conduction |
 | 15:05–15:35 | Coffee and informal discussion |
-| 15:35–16:15 | **Satoshi Taguchi**<br>Nonlinear Coupling of Flow and Heat Transfer around a Heated Sphere in a Rarefied Gas |
+| 15:35–16:15 | **Satoshi Taguchi** · Session chair: Seung-Yeal Ha<br>Nonlinear Coupling of Flow and Heat Transfer around a Heated Sphere in a Rarefied Gas |
 | 16:15–16:55 | **Masanari Hattori**<br>Kinetic theory analysis of a lid-driven cavity flow of a gas: behavior of the gas near sharp corners |
 | 16:55–17:25 | Coffee and informal discussion |
-| Evening | Optional restaurant dinner (planned, time to be announced) |
+| Evening | Optional dinner at participants’ own expense. Details will follow. |
 
 </section>
 
@@ -91,15 +90,17 @@ Open to the public, with live online viewing planned. Please register by **Wedne
 
 | Time (JST) | Session |
 | --- | --- |
-| 09:00–09:20 | Room opens and arrival |
-| 09:20–10:00 | **Maria Groppi**<br>Kinetic Boltzmann-BGK modeling of inert and reactive gas mixtures |
+| 08:50–09:20 | Room opens and arrival |
+| 09:20–10:00 | **Maria Groppi** · Session chair: Shigeru Takata<br>Kinetic Boltzmann-BGK modeling of inert and reactive gas mixtures |
 | 10:00–10:40 | **Marzia Bisi**<br>Hydrodynamic limits of a mixed Boltzmann-BGK model for gas mixtures |
 | 10:40–11:10 | Coffee and informal discussion |
-| 11:10–11:50 | **Seung-Yeal Ha**<br>On the comparison between phenomenological and kinetic theories of gas mixtures with applications to flocking |
+| 11:10–11:50 | **Seung-Yeal Ha** · Session chair: Kazuo Aoki<br>On the comparison between phenomenological and kinetic theories of gas mixtures with applications to flocking |
 | 11:50–12:30 | **Tomohiro Tanogami**<br>Microscopic derivation of two-dimensional fluid equations with friction |
 | 12:30–14:00 | Lunch break |
-| 14:00 onwards | [Afternoon social programme](social-events.md#cultural-visit), including the Heian Jingu visit at 15:00–16:00 |
-| 18:00–20:00 | [Official Dinner at Heian Jingu Kaikan](social-events.md#official-dinner) |
+| 14:45 | [Garden visit](social-events.md#kyoto-afternoon) · Meet in the **Heian Jingu Kaikan lobby**. Be ready to leave at 14:50. |
+| 15:00–16:00 | Guided visit to the Shin-en Garden and Shobikan |
+| 16:00–17:45 | Free time. Please be back at Heian Jingu Kaikan by **17:45**. |
+| 18:00–20:00 | [Official Dinner](social-events.md#official-dinner) · Geihinden, Heian Jingu Kaikan. The dining room opens at **17:30**. |
 
 </section>
 
@@ -110,20 +111,20 @@ Open to the public, with live online viewing planned. Please register by **Wedne
 
 | Time (JST) | Session |
 | --- | --- |
-| 09:00–09:20 | Room opens and arrival |
-| 09:20–10:00 | **Yasutaka Yamaguchi**<br>Connecting Molecular Dynamics to Fluid Mechanics and Thermodynamics through the Stress Extraction and Thermodynamic Integration |
+| 08:50–09:20 | Room opens and arrival |
+| 09:20–10:00 | **Yasutaka Yamaguchi** · Session chair: Alejandro L. Garcia<br>Connecting Molecular Dynamics to Fluid Mechanics and Thermodynamics through the Stress Extraction and Thermodynamic Integration |
 | 10:00–10:40 | **Hiroyoshi Nakano**<br>Probing Bare Shear Viscosity near Walls in Fluctuating Hydrodynamics |
 | 10:40–11:10 | Coffee and informal discussion |
-| 11:10–11:50 | **Tetsuya Kanagawa**<br>Continuum modeling of bubbly flows: from two-fluid model equations to weakly nonlinear wave equations |
+| 11:10–11:50 | **Tetsuya Kanagawa** · Session chair: Michael Dumbser<br>Continuum modeling of bubbly flows: from two-fluid model equations to weakly nonlinear wave equations |
 | 11:50–12:30 | **Francesca Brini**<br>An Application of Rational Extended Thermodynamics to Bubble Dynamics |
 | 12:30–13:45 | Lunch break |
-| 13:45–14:25 | **Elvira Barbera**<br>A Rational Extended Thermodynamic Model for Nanofluids |
+| 13:45–14:25 | **Elvira Barbera** · Session chair: Marco Ellero<br>A Rational Extended Thermodynamic Model for Nanofluids |
 | 14:25–15:05 | **Shigeru Taniguchi**<br>Physics-Informed Neural Networks for Shock Structure in Rational Extended Thermodynamics |
 | 15:05–15:35 | Coffee and informal discussion |
-| 15:35–16:15 | **Takashi Arima**<br>Nonisothermal Viscoelasticity in Rational Extended Thermodynamics |
+| 15:35–16:15 | **Takashi Arima** · Session chair: Shigeru Taniguchi<br>Nonisothermal Viscoelasticity in Rational Extended Thermodynamics |
 | 16:15–16:25 | Short break |
-| 16:25–17:10 | General discussion |
+| 16:25–17:10 | **General Discussion**<br>Which open problems in nonequilibrium flows should we tackle next? We welcome questions and ideas from all participants.<br>Moderator: Masaru Sugiyama<br>Panelists: Kazuo Aoki, Michael Dumbser, Marco Ellero, Alejandro L. Garcia, Tommaso Ruggeri and Henning Struchtrup |
 | 17:10–17:15 | Closing remarks and announcements · Takashi Arima |
-| Evening | Optional restaurant dinner (planned, time to be announced) |
+| Evening | Optional dinner at participants’ own expense. Details will follow. |
 
 </section>
