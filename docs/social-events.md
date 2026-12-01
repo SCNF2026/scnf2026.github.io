@@ -20,7 +20,7 @@ hide:
 
 ## An afternoon and evening in Kyoto { #kyoto-afternoon .no-permalink }
 
-For the garden visit, **meet in the lobby of Heian Jingu Kaikan by 14:45**. Be ready to leave at 14:50.
+For the garden visit, **meet in the lobby of [Heian Jingu Kaikan](https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%AE%89%E7%A5%9E%E5%AE%AE%E4%BC%9A%E9%A4%A8+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B7%A6%E4%BA%AC%E5%8C%BA%E5%B2%A1%E5%B4%8E%E8%A5%BF%E5%A4%A9%E7%8E%8B%E7%94%BA97&query_place_id=ChIJl3_BQ-QIAWARh9HlEj9dZTg){ target="_blank" rel="noopener" } by 14:45**. Be ready to leave at 14:50.
 
 <span id="thursday-10-december"></span>
 
@@ -38,11 +38,11 @@ For the garden visit, **meet in the lobby of Heian Jingu Kaikan by 14:45**. Be r
       <strong>Kyoto at your own pace</strong>
       <span>Take a short walk or stop at a café. Please be back at the Kaikan by 17:45.</span>
     </li>
-    <li>
+    <li id="official-dinner">
       <span class="scnf-route__number" aria-hidden="true">03</span>
       <span class="scnf-route__time">18:00–20:00</span>
-      <strong id="official-dinner">Dinner together</strong>
-      <span>Geihinden, the dining room at the Kaikan, opens at 17:30. A Japanese kaiseki dinner starts at 18:00.</span>
+      <strong>Official Dinner</strong>
+      <span>Geihinden, Heian Jingu Kaikan. Doors open at 17:30 for a Japanese kaiseki dinner at 18:00.</span>
     </li>
   </ol>
 </div>
@@ -449,7 +449,7 @@ For places to explore on your own, see [Explore Kyoto](explore-kyoto.md).
 <p class="scnf-visit-note" id="welcome-reception"><span id="tuesday-8-december"></span><span id="patio-map"></span>Registration for the 8 December Welcome Reception closed on 25 November. See the <a href="../program/#welcome-reception">reception time and venue</a>.</p>
 
 <nav class="scnf-actions scnf-social-actions" aria-label="Related workshop information" markdown>
-[Program](program.md){ .md-button }
+[View Thursday’s program](program.md#core-day-10-dec){ .md-button }
 </nav>
 
 <details class="scnf-travel-detail scnf-compact-detail" id="photo-credits" markdown>
