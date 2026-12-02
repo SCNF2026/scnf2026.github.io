@@ -97,7 +97,7 @@ Talks presenting the main ideas and motivations behind different theories of non
 | 11:10–11:50 | **Seung-Yeal Ha** · Session chair: Kazuo Aoki<br>On the comparison between phenomenological and kinetic theories of gas mixtures with applications to flocking |
 | 11:50–12:30 | **Tomohiro Tanogami**<br>Microscopic derivation of two-dimensional fluid equations with friction |
 | 12:30–14:00 | Lunch break |
-| 14:45 | [Garden visit](social-events.md#kyoto-afternoon) · Meet in the **Heian Jingu Kaikan lobby**. Be ready to leave at 14:50. |
+| 14:45 | [Garden visit](social-events.md#kyoto-afternoon) · Meet in the **[Heian Jingu Kaikan](https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E5%AE%89%E7%A5%9E%E5%AE%AE%E4%BC%9A%E9%A4%A8+%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B7%A6%E4%BA%AC%E5%8C%BA%E5%B2%A1%E5%B4%8E%E8%A5%BF%E5%A4%A9%E7%8E%8B%E7%94%BA97&query_place_id=ChIJl3_BQ-QIAWARh9HlEj9dZTg){ target="_blank" rel="noopener" } lobby**. Be ready to leave at 14:50. |
 | 15:00–16:00 | Guided visit to the Shin-en Garden and Shobikan |
 | 16:00–17:45 | Free time. Please be back at Heian Jingu Kaikan by **17:45**. |
 | 18:00–20:00 | [Official Dinner](social-events.md#official-dinner) · Geihinden, Heian Jingu Kaikan. The dining room opens at **17:30**. |
