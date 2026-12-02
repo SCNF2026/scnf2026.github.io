@@ -12,7 +12,7 @@ We were deeply saddened to learn that Professor Miroslav Grmela, one of the foun
 
 For speakers from across all four days, see [Invited Speakers](participants.md). Participation on 9–11 December is by invitation.
 
-**For speakers:** For the Open Day on 8 December, please send your slides (PDF or PowerPoint) to Takashi Arima by Sunday 6 December. Slides will be shown from the workshop computer. On 9–11 December, please use your own laptop. An HDMI cable will be available. Please bring an adapter if your laptop needs one.
+**For speakers:** We recommend a **16:9 slide format** for the projectors in both Room 1 and Room 2. For the Open Day on 8 December, please send your slides (PDF or PowerPoint) to Takashi Arima by Sunday 6 December. Slides will be shown from the workshop computer. On 9–11 December, please use your own laptop. An HDMI cable will be available. Please bring an adapter if your laptop needs one.
 
 <nav class="scnf-jump-links" aria-label="Program sections" markdown>
 [8th Dec. (Open Day)](#open-day)
