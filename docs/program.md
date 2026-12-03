@@ -8,6 +8,8 @@ hide:
 
 SCNF 2026 is a four-day workshop featuring talks and focused discussions on nonequilibrium flows.
 
+[Download the Book of Abstracts (PDF)](assets/SCNF2026_Book_of_Abstracts.pdf){ .md-button }
+
 We were deeply saddened to learn that Professor Miroslav Grmela, one of the founders of GENERIC, passed away in June 2026. He had kindly agreed to give a talk at SCNF 2026, and we remember him with gratitude.
 
 For speakers from across all four days, see [Invited Speakers](participants.md). Participation on 9–11 December is by invitation.
